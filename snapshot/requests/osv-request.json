@@ -1,0 +1,24 @@
+{
+  "queries": [
+    {
+      "package": {
+        "purl": "pkg:pypi/certifi@2026.11.20"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:pypi/charset-normalizer@3.5.3"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:pypi/idna@3.21"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:pypi/urllib3@2.8.0"
+      }
+    }
+  ]
+}

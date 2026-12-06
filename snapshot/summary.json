@@ -1,0 +1,60 @@
+{
+  "files_sha256": {
+    "express/osv-request.json": "c64359ad039c57ff4b4ace18c5ad29875f6e25e8897de5ba38d719dd1975e4b4",
+    "express/osv-response.json": "b6d1a26e330ddb48c74cda4970bd8416b1877a7d8ca06bc5a1125ec4faa2e152",
+    "express/package-lock.json": "380d88fd8ec39bc46b2642140ca56697573b09b2583fbf2a34d60d6b778fe580",
+    "express/scorecard.json": "9475379dbb94ccddcce6c1718509e7fa6b4218b2cabe5ac784fc4eb8c499bb7e",
+    "express/syft.cdx.json": "ae1d4dbfb57f91089db84f102f420dd727d75b4ec6eaf612be07f7b8073db760",
+    "flask/osv-request.json": "3556e0d345737c9952698c79a4d7ab356aac4d4bb2b636ec666b4d6d44a3b9f2",
+    "flask/osv-response.json": "e7e00f5759742ba9322ec6db4bd44d79d245d9831a06655a80cdb93e39c27928",
+    "flask/scorecard.json": "be4daa39aeb62bf6df4be8a1a8dbcdf5a7c8ebc51bdfbc93001f9242dd8e534a",
+    "flask/syft.cdx.json": "a1e81fb31b37b5f7deb24ae1bd1e9e4dbe55e9c9cece067a00c81d70f170aa58",
+    "requests/osv-request.json": "8ca7a317ab15590f85cf12549f02c5af354561e5423fb53229d63d37de84a4ba",
+    "requests/osv-response.json": "1d3b3028309f42f104f47f2023c84a49d3582b917a8eede35750fec991a596cf",
+    "requests/scorecard.json": "4292aef0bf56a380bb656c91427fab7d2e8e5ac4209e20c5ca3ad19a6cb6aae5",
+    "requests/syft.cdx.json": "816723e46f5b67387ed0cb656ecc58e0960b573d4275a5a4e2f8e7336f4e7ffb"
+  },
+  "finished_at_utc": "2026-12-06T05:20:45+00:00",
+  "npm": "11.19.1",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "results": [
+    {
+      "collected_at_utc": "2026-12-06T05:20:45+00:00",
+      "dependency_versions": 6,
+      "ecosystem": "pypi",
+      "project": "Flask",
+      "root_repository": "pallets/flask",
+      "root_scorecard": 7.1,
+      "root_scorecard_commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "root_scorecard_date": "2026-11-30",
+      "version": "3.1.2",
+      "versions_with_public_osv_matches": 0
+    },
+    {
+      "collected_at_utc": "2026-12-06T05:20:45+00:00",
+      "dependency_versions": 4,
+      "ecosystem": "pypi",
+      "project": "Requests",
+      "root_repository": "psf/requests",
+      "root_scorecard": 7.7,
+      "root_scorecard_commit": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+      "root_scorecard_date": "2026-11-30",
+      "version": "2.32.5",
+      "versions_with_public_osv_matches": 0
+    },
+    {
+      "collected_at_utc": "2026-12-06T05:20:45+00:00",
+      "dependency_versions": 66,
+      "ecosystem": "npm",
+      "project": "Express",
+      "root_repository": "expressjs/express",
+      "root_scorecard": 8.9,
+      "root_scorecard_commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+      "root_scorecard_date": "2026-11-30T21:19:19Z",
+      "version": "5.1.0",
+      "versions_with_public_osv_matches": 0
+    }
+  ],
+  "started_at_utc": "2026-12-06T05:20:31+00:00",
+  "syft": "Application:   syft\nVersion:       1.38.0\nBuildDate:     2025-11-17T17:42:49Z\nGitCommit:     a033ae525f6c7ef937c6f49513e3403f07a1d6c0\nGitDescription: v1.38.0\nPlatform:      linux/amd64\nGoVersion:     go1.25.4\nCompiler:      gc\nSchemaVersion: 16.1.0"
+}

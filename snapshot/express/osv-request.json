@@ -1,0 +1,334 @@
+{
+  "queries": [
+    {
+      "package": {
+        "purl": "pkg:npm/accepts@2.0.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/body-parser@2.4.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/bytes@3.1.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/call-bind-apply-helpers@1.0.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/call-bound@1.0.4"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/content-disposition@1.1.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/content-type@1.0.5"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/content-type@2.1.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/cookie-signature@1.2.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/cookie@0.7.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/debug@4.4.3"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/depd@2.0.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/depwitness-root@0.0.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/dunder-proto@1.0.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/ee-first@1.1.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/encodeurl@2.0.3"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/es-define-property@1.0.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/es-errors@1.3.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/es-object-atoms@1.1.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/escape-html@1.0.3"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/etag@1.8.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/finalhandler@2.1.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/forwarded@0.2.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/fresh@2.0.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/function-bind@1.1.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/get-intrinsic@1.3.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/get-proto@1.0.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/gopd@1.2.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/has-symbols@1.1.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/hasown@2.0.4"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/http-errors@2.0.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/iconv-lite@0.7.3"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/inherits@2.0.4"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/ipaddr.js@1.9.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/is-promise@4.0.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/math-intrinsics@1.1.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/media-typer@1.1.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/merge-descriptors@2.0.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/mime-db@1.54.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/mime-types@3.0.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/ms@2.1.3"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/negotiator@1.1.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/object-inspect@1.14.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/on-finished@2.4.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/once@1.4.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/parseurl@1.3.3"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/path-to-regexp@8.4.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/proxy-addr@2.0.8"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/qs@6.17.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/range-parser@1.3.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/raw-body@3.0.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/router@2.3.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/safer-buffer@2.1.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/send@1.2.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/serve-static@2.2.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/setprototypeof@1.2.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/side-channel-list@1.0.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/side-channel-map@1.0.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/side-channel-weakmap@1.0.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/side-channel@1.1.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/statuses@2.0.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/toidentifier@1.0.1"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/type-is@2.1.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/unpipe@1.0.0"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/vary@1.1.2"
+      }
+    },
+    {
+      "package": {
+        "purl": "pkg:npm/wrappy@1.0.2"
+      }
+    }
+  ]
+}
