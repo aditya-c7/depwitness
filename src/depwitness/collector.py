@@ -631,7 +631,7 @@ def write_snapshot_and_manifest(
     enriched_text = snapshot.model_dump_json(indent=2)
     if not enriched_text.endswith("\n"):
         enriched_text += "\n"
-    enriched_path.write_text(enriched_text, encoding="utf-8")
+    enriched_path.write_text(enriched_text, encoding="utf-8", newline="\n")
     manifest_path = snapshot_dir / "manifest.json"
     path_by_relative: dict[str, Path] = {}
     for candidate_path in list(extra_paths) + [enriched_path]:
@@ -656,5 +656,7 @@ def write_snapshot_and_manifest(
         "targets": snapshot.metadata.target_purls,
         "files": manifest_files,
     }
-    manifest_path.write_text(json.dumps(manifest_data, indent=2) + "\n", encoding="utf-8")
+    manifest_path.write_text(
+        json.dumps(manifest_data, indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
     return manifest_path

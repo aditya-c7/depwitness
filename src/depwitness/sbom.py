@@ -43,7 +43,7 @@ def ensure_scan_input(target_dir: Path, name: str, version: str) -> Path:
     }
     content = json.dumps(package_data, indent=2) + "\n"
     if not package_path.is_file() or package_path.read_text(encoding="utf-8") != content:
-        package_path.write_text(content, encoding="utf-8")
+        package_path.write_text(content, encoding="utf-8", newline="\n")
     npm_exe = shutil.which("npm") or shutil.which("npm.cmd") or "npm"
     if os.name == "nt":
         npm_command = [
