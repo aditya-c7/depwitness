@@ -7,6 +7,11 @@ depwitness collects Syft, deps.dev, OpenSSF Scorecard, and OSV data for one pinn
 
 Milestone 1 sample: `express@4.21.2` only, pinned in [config/targets.json](config/targets.json). All counts below describe this one release, not the npm ecosystem.
 
+Two SBOM comparisons are reported separately. Do not merge them:
+
+- Saved npm lockfile vs. Syft SBOM: 69 of 69 package versions matched. Evidence: [targets/npm/express-4.21.2/package-lock.json](targets/npm/express-4.21.2/package-lock.json) and [snapshot/sboms/express-4.21.2.cdx.json](snapshot/sboms/express-4.21.2.cdx.json). This says Syft read the saved lockfile completely.
+- deps.dev graph vs. Syft SBOM: 65 of 72 exact package versions matched. This says the deps.dev resolved graph and the lockfile resolved by npm today are not the same set (see [Coverage](#coverage)).
+
 ## Tools used
 
 | Tool | Version | Note |
@@ -76,7 +81,7 @@ Source: [report/coverage.csv](report/coverage.csv). Counts include the root node
 | OSV flagged packages | 3 |
 | Canonical OSV advisories | 8 |
 | In Syft SBOM | 65 |
-| Missing from SBOM | 7 |
+| Only in deps.dev | 7 |
 
 All 72 packages mapped to a GitHub repo. The 16 packages with no Scorecard data had a mapped repo and received an HTTP 404 from the Scorecard API. No package had a Scorecard aggregate score of 0 in this sample.
 
@@ -111,7 +116,10 @@ get-intrinsic@1.3.0
 object-inspect@1.14.0
 ```
 
-The Syft-only group shows installed versions resolved by npm today can differ from the versions deps.dev resolved for the same ranges.
+The seven only-in-deps.dev entries are four version differences and three dependencies introduced by `get-intrinsic@1.3.1` in the deps.dev graph:
+
+- Version differences (deps.dev version, then the version in the lockfile and Syft SBOM): `encodeurl@1.0.2` vs. `encodeurl@1.0.4`, `encodeurl@2.0.1` vs. `encodeurl@2.0.3`, `get-intrinsic@1.3.1` vs. `get-intrinsic@1.3.0`, `object-inspect@1.13.4` vs. `object-inspect@1.14.0`. These four are also the whole only-in-Syft group above, at different versions.
+- Introduced by `pkg:npm/get-intrinsic@1.3.1`: `async-function@1.0.0`, `async-generator-function@1.0.0`, `generator-function@2.0.1`. In the deps.dev graph these three are reachable only from `get-intrinsic@1.3.1`, and they have no counterpart in the saved lockfile or the Syft SBOM.
 
 ## Risk summary
 
