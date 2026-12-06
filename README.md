@@ -10,7 +10,7 @@ A small reproducibility pilot for the OpenSSF BEAR mentorship. The December 6, 2
 
 ## Verify the saved result
 
-Run `python verify.py` from the repository root. It verifies raw-file hashes and checks the dependency, OSV, and Scorecard counts against the stored JSON. It makes no network requests.
+Open the [frozen December 6 snapshot](https://github.com/aditya-c7/depwitness/tree/f280aaf8c80bf599798a536f3f67c82152c84b9c) for the collector and raw JSON. Check out `pilot-2026-12-06` and run `python verify.py` from the repository root. It verifies raw-file hashes and checks the dependency, OSV, and Scorecard counts against the stored JSON. It makes no network requests.
 
 For a new live snapshot, run `python collect.py --syft /path/to/syft --output new-snapshot` using Python 3.12, npm, and Syft 1.38.0 or a compatible release. The script uses isolated temporary install directories. npm install scripts and Python source builds are disabled. Root releases are pinned. Transitive resolution and API results can change, so use the frozen snapshot to reproduce the published table.
 
