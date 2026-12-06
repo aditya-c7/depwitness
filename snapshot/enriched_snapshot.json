@@ -1,0 +1,6004 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-06T05:32:38Z",
+    "tools": {
+      "syft": "Application:   syft; Version:       1.57.2; BuildDate:     2026-11-16T19:59:16Z; GitCommit:     1a72047fd46c72e0a12ee77e24b23d2316753d08; GitDescription: v1.57.2; Platform:      windows/amd64; GoVersion:     go1.27.3; Compiler:      gc; SchemaVersion: 16.1.13",
+      "python": "3.12.6",
+      "httpx": "0.28.1"
+    },
+    "target_purls": [
+      "pkg:npm/express@4.21.2"
+    ]
+  },
+  "packages": [
+    {
+      "purl": "pkg:npm/accepts@1.3.8",
+      "name": "accepts",
+      "version": "1.3.8",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/accepts",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.7,
+        "repo": "jshttp/accepts",
+        "commit": "19db02a05c325e1814833c1b6fde58acdb5ba96a",
+        "date": "2026-07-06T22:37:05Z",
+        "checks": [
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 5
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 7
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 8
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "CI-Tests",
+            "score": 4
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/array-flatten@1.1.1",
+      "name": "array-flatten",
+      "version": "1.1.1",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "blakeembrey/array-flatten",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 3.3,
+        "repo": "blakeembrey/array-flatten",
+        "commit": "97ee847d203dd0f819bbf0972fa285fcc22b258e",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 2
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": -1
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/async-function@1.0.0",
+      "name": "async-function",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "ljharb/async-function",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "ljharb/async-function",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": false,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/async-generator-function@1.0.0",
+      "name": "async-generator-function",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "ljharb/async-generator-function",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "ljharb/async-generator-function",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": false,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/body-parser@1.20.3",
+      "name": "body-parser",
+      "version": "1.20.3",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "expressjs/body-parser",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 7.9,
+        "repo": "expressjs/body-parser",
+        "commit": "ce0ae132c13fc9d38ee19e4abaa41575408ba3fa",
+        "date": "2026-12-04T17:30:35Z",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 6
+          },
+          {
+            "name": "Maintained",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 6
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 9
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 1
+          },
+          {
+            "name": "CI-Tests",
+            "score": 9
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [
+          "CVE-2026-111181",
+          "CVE-2026-12590"
+        ],
+        "matched_ids": [
+          "GHSA-27r3-jxmh-p828",
+          "GHSA-v422-hmwv-36x6"
+        ]
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/bytes@3.1.2",
+      "name": "bytes",
+      "version": "3.1.2",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "visionmedia/bytes.js",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.8,
+        "repo": "visionmedia/bytes.js",
+        "commit": "9ddc13b6c66e0cb293616fba246e05db4b6cef4d",
+        "date": "2026-11-16",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/call-bind-apply-helpers@1.0.2",
+      "name": "call-bind-apply-helpers",
+      "version": "1.0.2",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "ljharb/call-bind-apply-helpers",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "ljharb/call-bind-apply-helpers",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/call-bound@1.0.4",
+      "name": "call-bound",
+      "version": "1.0.4",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 4,
+      "repo": "ljharb/call-bound",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "ljharb/call-bound",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/content-disposition@0.5.4",
+      "name": "content-disposition",
+      "version": "0.5.4",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/content-disposition",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.4,
+        "repo": "jshttp/content-disposition",
+        "commit": "01734c246fd5988db939e0a41083b17987126655",
+        "date": "2026-12-01T09:55:25Z",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 6
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 3
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 9
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 5
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "CI-Tests",
+            "score": 8
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/content-type@1.0.5",
+      "name": "content-type",
+      "version": "1.0.5",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/content-type",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 7.4,
+        "repo": "jshttp/content-type",
+        "commit": "5d8c14e1a238e1841f621145c6426bf2cd20a72c",
+        "date": "2026-11-16",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 5
+          },
+          {
+            "name": "Maintained",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 4
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 5
+          },
+          {
+            "name": "SAST",
+            "score": 9
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/cookie-signature@1.0.6",
+      "name": "cookie-signature",
+      "version": "1.0.6",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "visionmedia/node-cookie-signature",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.3,
+        "repo": "visionmedia/node-cookie-signature",
+        "commit": "b7bd4cb9500bfa5e696143f51d61e5f24f7a625d",
+        "date": "2026-11-23",
+        "checks": [
+          {
+            "name": "Pinned-Dependencies",
+            "score": -1
+          },
+          {
+            "name": "Code-Review",
+            "score": 2
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": -1
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/cookie@0.7.1",
+      "name": "cookie",
+      "version": "0.7.1",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/cookie",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 7.9,
+        "repo": "jshttp/cookie",
+        "commit": "51c485421a95ee796de6d8dab53a5ade0a20db8a",
+        "date": "2026-08-25T08:01:38Z",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": -1
+          },
+          {
+            "name": "CI-Tests",
+            "score": 9
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 6
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 10
+          },
+          {
+            "name": "SAST",
+            "score": 9
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 2
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/debug@2.6.9",
+      "name": "debug",
+      "version": "2.6.9",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "visionmedia/debug",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.8,
+        "repo": "visionmedia/debug",
+        "commit": "666dbc50680933bde9e7fde3a6c3241102e8f60b",
+        "date": "2026-11-16",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 4
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": -1
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": -1
+          },
+          {
+            "name": "Maintained",
+            "score": 1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": -1
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/depd@2.0.0",
+      "name": "depd",
+      "version": "2.0.0",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "dougwilson/nodejs-depd",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.8,
+        "repo": "dougwilson/nodejs-depd",
+        "commit": "7ad9a48dff1e7fe52d4298da7c1235944073bfc9",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/destroy@1.2.0",
+      "name": "destroy",
+      "version": "1.2.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "stream-utils/destroy",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.8,
+        "repo": "stream-utils/destroy",
+        "commit": "f387a486a42869ab8ef1c37a90922925063aeb57",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/dunder-proto@1.0.1",
+      "name": "dunder-proto",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 6,
+      "repo": "es-shims/dunder-proto",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "es-shims/dunder-proto",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/ee-first@1.1.1",
+      "name": "ee-first",
+      "version": "1.1.1",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "jonathanong/ee-first",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.0,
+        "repo": "jonathanong/ee-first",
+        "commit": "661cfe51c4ad65b968ca909b70772a007a098764",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Dangerous-Workflow",
+            "score": -1
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Token-Permissions",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/encodeurl@1.0.2",
+      "name": "encodeurl",
+      "version": "1.0.2",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "pillarjs/encodeurl",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.3,
+        "repo": "pillarjs/encodeurl",
+        "commit": "059977240f83b724c75b4f8f684d583dd4779c48",
+        "date": "2025-12-01T21:27:53Z",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "CI-Tests",
+            "score": 5
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 2
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 4
+          },
+          {
+            "name": "SAST",
+            "score": 8
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": false,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/encodeurl@2.0.1",
+      "name": "encodeurl",
+      "version": "2.0.1",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "pillarjs/encodeurl",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.3,
+        "repo": "pillarjs/encodeurl",
+        "commit": "059977240f83b724c75b4f8f684d583dd4779c48",
+        "date": "2025-12-01T21:27:53Z",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "CI-Tests",
+            "score": 5
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 2
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 4
+          },
+          {
+            "name": "SAST",
+            "score": 8
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": false,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/es-define-property@1.0.1",
+      "name": "es-define-property",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "ljharb/es-define-property",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "ljharb/es-define-property",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/es-errors@1.3.0",
+      "name": "es-errors",
+      "version": "1.3.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 3,
+      "repo": "ljharb/es-errors",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "ljharb/es-errors",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/es-object-atoms@1.1.2",
+      "name": "es-object-atoms",
+      "version": "1.1.2",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "ljharb/es-object-atoms",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "ljharb/es-object-atoms",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/escape-html@1.0.3",
+      "name": "escape-html",
+      "version": "1.0.3",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "component/escape-html",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.0,
+        "repo": "component/escape-html",
+        "commit": "b42947eefa79efff01b3fe988c4c7e7b051ec8d8",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": -1
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": -1
+          },
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Token-Permissions",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/etag@1.8.1",
+      "name": "etag",
+      "version": "1.8.1",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/etag",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.0,
+        "repo": "jshttp/etag",
+        "commit": "5df2cfdd46d310ccf51638d5b702375cbd99da44",
+        "date": "2026-06-22T22:54:45Z",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "CI-Tests",
+            "score": 3
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 1
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 2
+          },
+          {
+            "name": "SAST",
+            "score": 7
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/express@4.21.2",
+      "name": "express",
+      "version": "4.21.2",
+      "ecosystem": "npm",
+      "relation": "SELF",
+      "depth": 0,
+      "repo": "expressjs/express",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 8.9,
+        "repo": "expressjs/express",
+        "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+        "date": "2026-11-30T21:19:19Z",
+        "checks": [
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 6
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "SAST",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": -1
+          },
+          {
+            "name": "CI-Tests",
+            "score": 10
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/finalhandler@1.3.1",
+      "name": "finalhandler",
+      "version": "1.3.1",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "pillarjs/finalhandler",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 7.1,
+        "repo": "pillarjs/finalhandler",
+        "commit": "17a43509f8c322b611f27c3d991ede7416c8da05",
+        "date": "2026-12-03T21:05:29Z",
+        "checks": [
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 5
+          },
+          {
+            "name": "Maintained",
+            "score": 5
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 6
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 8
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          },
+          {
+            "name": "CI-Tests",
+            "score": 6
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/forwarded@0.2.0",
+      "name": "forwarded",
+      "version": "0.2.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "jshttp/forwarded",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 5.1,
+        "repo": "jshttp/forwarded",
+        "commit": "b3097d832aea409b1a1934fd60ecba8129116edc",
+        "date": "2026-11-09",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 1
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 2
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 7
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/fresh@0.5.2",
+      "name": "fresh",
+      "version": "0.5.2",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/fresh",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.9,
+        "repo": "jshttp/fresh",
+        "commit": "388c73ea2bfd40a5d4a9c367f37445b9885e92a6",
+        "date": "2026-12-02T22:54:16Z",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 3
+          },
+          {
+            "name": "Maintained",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 6
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 7
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 6
+          },
+          {
+            "name": "CI-Tests",
+            "score": 5
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/function-bind@1.1.2",
+      "name": "function-bind",
+      "version": "1.1.2",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "Raynos/function-bind",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 4.5,
+        "repo": "Raynos/function-bind",
+        "commit": "40197beb5f4cf89dd005f0b268256c1e4716ea81",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 1
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/generator-function@2.0.1",
+      "name": "generator-function",
+      "version": "2.0.1",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "TimothyGu/generator-function",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "TimothyGu/generator-function",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": false,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/get-intrinsic@1.3.1",
+      "name": "get-intrinsic",
+      "version": "1.3.1",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 4,
+      "repo": "ljharb/get-intrinsic",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 3.8,
+        "repo": "ljharb/get-intrinsic",
+        "commit": "dddf5ac2693ef9acc9e2f3ca5d501ba645e50090",
+        "date": "2026-11-23",
+        "checks": [
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": -1
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": false,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/get-proto@1.0.1",
+      "name": "get-proto",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "ljharb/get-proto",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "ljharb/get-proto",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/gopd@1.2.0",
+      "name": "gopd",
+      "version": "1.2.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "ljharb/gopd",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 3.8,
+        "repo": "ljharb/gopd",
+        "commit": "662b07819410e3f83329721bb890ea91f4db47e0",
+        "date": "2026-11-23",
+        "checks": [
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/has-symbols@1.1.0",
+      "name": "has-symbols",
+      "version": "1.1.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "inspect-js/has-symbols",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 3.8,
+        "repo": "inspect-js/has-symbols",
+        "commit": "8e5041604a716727cb95bb8ec1e25423a427756d",
+        "date": "2026-11-02",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/hasown@2.0.4",
+      "name": "hasown",
+      "version": "2.0.4",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "inspect-js/hasOwn",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "inspect-js/hasOwn",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/http-errors@2.0.0",
+      "name": "http-errors",
+      "version": "2.0.0",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/http-errors",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 7.2,
+        "repo": "jshttp/http-errors",
+        "commit": "814207e1f69eab337d82794c8f4e552805d02047",
+        "date": "2026-12-01T09:55:32Z",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 6
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 7
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 4
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "CI-Tests",
+            "score": 1
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/iconv-lite@0.4.24",
+      "name": "iconv-lite",
+      "version": "0.4.24",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "ashtuchkin/iconv-lite",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 5.7,
+        "repo": "ashtuchkin/iconv-lite",
+        "commit": "b5a801b6388299451886d72ccf0f33a501f6b7ef",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 2
+          },
+          {
+            "name": "Maintained",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 4
+          },
+          {
+            "name": "SAST",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/inherits@2.0.4",
+      "name": "inherits",
+      "version": "2.0.4",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "isaacs/inherits",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 3.6,
+        "repo": "isaacs/inherits",
+        "commit": "b10941ca718ae3a01b4183fb4d044f055f109a74",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/ipaddr.js@1.9.1",
+      "name": "ipaddr.js",
+      "version": "1.9.1",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "whitequark/ipaddr.js",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 5.2,
+        "repo": "whitequark/ipaddr.js",
+        "commit": "5eea100ddeae9663f8dde970f9f94b05d0c5cba0",
+        "date": "2026-11-02",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 7
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 7
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/math-intrinsics@1.1.0",
+      "name": "math-intrinsics",
+      "version": "1.1.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 5,
+      "repo": "es-shims/math-intrinsics",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "es-shims/math-intrinsics",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/media-typer@0.3.0",
+      "name": "media-typer",
+      "version": "0.3.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "jshttp/media-typer",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 5.6,
+        "repo": "jshttp/media-typer",
+        "commit": "102bab110bdbc87c76bc0bd585a5f5e754204b13",
+        "date": "2026-10-13T02:33:55Z",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 2
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 5
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 9
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          },
+          {
+            "name": "CI-Tests",
+            "score": 7
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/merge-descriptors@1.0.3",
+      "name": "merge-descriptors",
+      "version": "1.0.3",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "sindresorhus/merge-descriptors",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 3.4,
+        "repo": "sindresorhus/merge-descriptors",
+        "commit": "1780e2b719eb1f3edad4053e2d4447e2bb51f675",
+        "date": "2026-11-23",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/methods@1.1.2",
+      "name": "methods",
+      "version": "1.1.2",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/methods",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 5.1,
+        "repo": "jshttp/methods",
+        "commit": "f89e491ab3f2a1e8c418648b890da2e96ef15edb",
+        "date": "2026-11-09",
+        "checks": [
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 2
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "SAST",
+            "score": 8
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/mime-db@1.52.0",
+      "name": "mime-db",
+      "version": "1.52.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 3,
+      "repo": "jshttp/mime-db",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.6,
+        "repo": "jshttp/mime-db",
+        "commit": "ba120a7f71bc8ab7d5299e88c0049063239029a7",
+        "date": "2026-08-24T21:42:25Z",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 5
+          },
+          {
+            "name": "CI-Tests",
+            "score": 8
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 10
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 1
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 2
+          },
+          {
+            "name": "SAST",
+            "score": 9
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/mime-types@2.1.35",
+      "name": "mime-types",
+      "version": "2.1.35",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "jshttp/mime-types",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.9,
+        "repo": "jshttp/mime-types",
+        "commit": "3a1187ee21388efe46b916d4991589d595bcb26c",
+        "date": "2026-12-01T09:54:32Z",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 6
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 7
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "CI-Tests",
+            "score": 1
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/mime@1.6.0",
+      "name": "mime",
+      "version": "1.6.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "broofa/node-mime",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 4.3,
+        "repo": "broofa/node-mime",
+        "commit": "ddc25d2276759df702a8e91b257bc7b8738f5f4b",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 6
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Packaging",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 4
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/ms@2.0.0",
+      "name": "ms",
+      "version": "2.0.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "zeit/ms",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 5.0,
+        "repo": "zeit/ms",
+        "commit": "4ff48cec099f0514c3e9bbca18706c9c21122bfb",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/ms@2.1.3",
+      "name": "ms",
+      "version": "2.1.3",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "vercel/ms",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 5.0,
+        "repo": "vercel/ms",
+        "commit": "4ff48cec099f0514c3e9bbca18706c9c21122bfb",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Branch-Protection",
+            "score": -1
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/negotiator@0.6.3",
+      "name": "negotiator",
+      "version": "0.6.3",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "jshttp/negotiator",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.9,
+        "repo": "jshttp/negotiator",
+        "commit": "14b0a7b88e7e7bb1cae38681195951bff29ca2fd",
+        "date": "2026-10-20T12:44:21Z",
+        "checks": [
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Code-Review",
+            "score": 6
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 3
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 4
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 8
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "CI-Tests",
+            "score": 5
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/object-inspect@1.13.4",
+      "name": "object-inspect",
+      "version": "1.13.4",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 3,
+      "repo": "inspect-js/object-inspect",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 5.1,
+        "repo": "inspect-js/object-inspect",
+        "commit": "0b7f10293627c0cadd48157ddf7e7634282170c0",
+        "date": "2026-11-23",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": false,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/on-finished@2.4.1",
+      "name": "on-finished",
+      "version": "2.4.1",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/on-finished",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 7.1,
+        "repo": "jshttp/on-finished",
+        "commit": "9a73f9c1c0b7a17c84b7d68ac5212b11a272cd6a",
+        "date": "2026-12-01T09:53:46Z",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 4
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 7
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 5
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 7
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "CI-Tests",
+            "score": 3
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/parseurl@1.3.3",
+      "name": "parseurl",
+      "version": "1.3.3",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "pillarjs/parseurl",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "pillarjs/parseurl",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/path-to-regexp@0.1.12",
+      "name": "path-to-regexp",
+      "version": "0.1.12",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "pillarjs/path-to-regexp",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 7.1,
+        "repo": "pillarjs/path-to-regexp",
+        "commit": "8877f41873e37a30258d3935feaf1d2679321735",
+        "date": "2026-08-28T18:42:16Z",
+        "checks": [
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 1
+          },
+          {
+            "name": "CI-Tests",
+            "score": 9
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 5
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 4
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 3
+          },
+          {
+            "name": "SAST",
+            "score": 9
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [
+          "CVE-2024-45296"
+        ],
+        "matched_ids": [
+          "GHSA-37ch-88jc-xwx2"
+        ]
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/proxy-addr@2.0.8",
+      "name": "proxy-addr",
+      "version": "2.0.8",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/proxy-addr",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 7.3,
+        "repo": "jshttp/proxy-addr",
+        "commit": "a11ad82545698af5c33e59f3ed0b52eab79bf610",
+        "date": "2026-09-15T06:04:58Z",
+        "checks": [
+          {
+            "name": "Maintained",
+            "score": 8
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Code-Review",
+            "score": 5
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 5
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 8
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          },
+          {
+            "name": "CI-Tests",
+            "score": 6
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/qs@6.13.0",
+      "name": "qs",
+      "version": "6.13.0",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "ljharb/qs",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 5.8,
+        "repo": "ljharb/qs",
+        "commit": "43baea4655cb9b543fb1c5cc0db95cde42852140",
+        "date": "2026-11-16",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Maintained",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 5
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": -1
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [
+          "CVE-2025-15284",
+          "CVE-2026-110816",
+          "CVE-2026-2391",
+          "CVE-2026-82417",
+          "CVE-2026-8723"
+        ],
+        "matched_ids": [
+          "GHSA-4mjr-xmp4-gh2g",
+          "GHSA-6pq8-jhm2-2vcw",
+          "GHSA-6rw7-vpxm-498p",
+          "GHSA-q8mj-m7cp-5q26",
+          "GHSA-w7fw-mjwx-w883"
+        ]
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/range-parser@1.2.1",
+      "name": "range-parser",
+      "version": "1.2.1",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/range-parser",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.7,
+        "repo": "jshttp/range-parser",
+        "commit": "a493aad9561a69c44e90051fa4d75d4ad48aed7c",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 5
+          },
+          {
+            "name": "Maintained",
+            "score": 8
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 6
+          },
+          {
+            "name": "SAST",
+            "score": 7
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/raw-body@2.5.2",
+      "name": "raw-body",
+      "version": "2.5.2",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "stream-utils/raw-body",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.3,
+        "repo": "stream-utils/raw-body",
+        "commit": "001c5f794d609a0920e6ec7548c65e4571e7d1f8",
+        "date": "2026-12-01T09:54:48Z",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 1
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 5
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 4
+          },
+          {
+            "name": "SAST",
+            "score": 9
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 3
+          },
+          {
+            "name": "CI-Tests",
+            "score": 10
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/safe-buffer@5.2.1",
+      "name": "safe-buffer",
+      "version": "5.2.1",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "feross/safe-buffer",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.5,
+        "repo": "feross/safe-buffer",
+        "commit": "bc5ead0f17e0da69bb97f727d19787778b738acc",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Code-Review",
+            "score": 1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": -1
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Branch-Protection",
+            "score": -1
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/safer-buffer@2.1.2",
+      "name": "safer-buffer",
+      "version": "2.1.2",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 3,
+      "repo": "ChALkeR/safer-buffer",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.1,
+        "repo": "ChALkeR/safer-buffer",
+        "commit": "ed7f4fbca47c851873bc39a5a465d0de6d380950",
+        "date": "2026-11-23",
+        "checks": [
+          {
+            "name": "Dangerous-Workflow",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": -1
+          },
+          {
+            "name": "Code-Review",
+            "score": 1
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/send@0.19.0",
+      "name": "send",
+      "version": "0.19.0",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "pillarjs/send",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.8,
+        "repo": "pillarjs/send",
+        "commit": "4d246b3429f3ea44bb3a3193ef30d4497400f8ef",
+        "date": "2026-12-01T09:54:36Z",
+        "checks": [
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 3
+          },
+          {
+            "name": "Code-Review",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 7
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "CI-Tests",
+            "score": 2
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/serve-static@1.16.2",
+      "name": "serve-static",
+      "version": "1.16.2",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "expressjs/serve-static",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 7.0,
+        "repo": "expressjs/serve-static",
+        "commit": "6e3606f2892df213e8fa738b51a36ba711e86ce8",
+        "date": "2026-11-30T21:17:27Z",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 6
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 7
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          },
+          {
+            "name": "CI-Tests",
+            "score": 0
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/setprototypeof@1.2.0",
+      "name": "setprototypeof",
+      "version": "1.2.0",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "wesleytodd/setprototypeof",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 3.2,
+        "repo": "wesleytodd/setprototypeof",
+        "commit": "129b00faad103bb9ceace038c85fda03628bbc13",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Dangerous-Workflow",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Code-Review",
+            "score": 2
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/side-channel-list@1.0.1",
+      "name": "side-channel-list",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 3,
+      "repo": "ljharb/side-channel-list",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "ljharb/side-channel-list",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/side-channel-map@1.0.1",
+      "name": "side-channel-map",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 3,
+      "repo": "ljharb/side-channel-map",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "ljharb/side-channel-map",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/side-channel-weakmap@1.0.2",
+      "name": "side-channel-weakmap",
+      "version": "1.0.2",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 3,
+      "repo": "ljharb/side-channel-weakmap",
+      "scorecard": {
+        "state": "NO_SCORECARD_DATA",
+        "score": null,
+        "repo": "ljharb/side-channel-weakmap",
+        "commit": null,
+        "date": null,
+        "checks": []
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/side-channel@1.1.1",
+      "name": "side-channel",
+      "version": "1.1.1",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "ljharb/side-channel",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 3.8,
+        "repo": "ljharb/side-channel",
+        "commit": "3d260956bc92a85f140352bd814dc5c9d31fc65a",
+        "date": "2026-11-16",
+        "checks": [
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": -1
+          },
+          {
+            "name": "Security-Policy",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/statuses@2.0.1",
+      "name": "statuses",
+      "version": "2.0.1",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/statuses",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 7.1,
+        "repo": "jshttp/statuses",
+        "commit": "770a97d931c1bb40ebbfefdbb77f0419601890b5",
+        "date": "2026-03-09T21:47:24Z",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 8
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 6
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 9
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          },
+          {
+            "name": "CI-Tests",
+            "score": 9
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/toidentifier@1.0.1",
+      "name": "toidentifier",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "component/toidentifier",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.8,
+        "repo": "component/toidentifier",
+        "commit": "a885785de8dc9eb3f5dba0c38de034ffdb68223f",
+        "date": "2026-11-30",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/type-is@1.6.18",
+      "name": "type-is",
+      "version": "1.6.18",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/type-is",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.8,
+        "repo": "jshttp/type-is",
+        "commit": "3fe15564b3585a28442a9d88421b8ac8954b9efc",
+        "date": "2026-08-10T22:00:26Z",
+        "checks": [
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Maintained",
+            "score": 4
+          },
+          {
+            "name": "Code-Review",
+            "score": 7
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 2
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 10
+          },
+          {
+            "name": "SAST",
+            "score": 7
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "CI-Tests",
+            "score": 4
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/unpipe@1.0.0",
+      "name": "unpipe",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "relation": "INDIRECT",
+      "depth": 2,
+      "repo": "stream-utils/unpipe",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.0,
+        "repo": "stream-utils/unpipe",
+        "commit": "a69045d0f12752d64310eea365efa015cbfc97c5",
+        "date": "2026-11-16",
+        "checks": [
+          {
+            "name": "Dangerous-Workflow",
+            "score": -1
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Code-Review",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": -1
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/utils-merge@1.0.1",
+      "name": "utils-merge",
+      "version": "1.0.1",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jaredhanson/utils-merge",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 2.1,
+        "repo": "jaredhanson/utils-merge",
+        "commit": "28785ebce0697c077510debbaf08dcbe344953e7",
+        "date": "2026-11-23",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 1
+          },
+          {
+            "name": "Token-Permissions",
+            "score": -1
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": -1
+          },
+          {
+            "name": "Maintained",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": -1
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Security-Policy",
+            "score": 0
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "SAST",
+            "score": 0
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    },
+    {
+      "purl": "pkg:npm/vary@1.1.2",
+      "name": "vary",
+      "version": "1.1.2",
+      "ecosystem": "npm",
+      "relation": "DIRECT",
+      "depth": 1,
+      "repo": "jshttp/vary",
+      "scorecard": {
+        "state": "SCORED",
+        "score": 6.4,
+        "repo": "jshttp/vary",
+        "commit": "d31197cae861dccf2f635a805cc91a4aaf745eb5",
+        "date": "2026-12-01T09:56:16Z",
+        "checks": [
+          {
+            "name": "Code-Review",
+            "score": 3
+          },
+          {
+            "name": "Binary-Artifacts",
+            "score": 10
+          },
+          {
+            "name": "Packaging",
+            "score": -1
+          },
+          {
+            "name": "Maintained",
+            "score": 4
+          },
+          {
+            "name": "Dangerous-Workflow",
+            "score": 10
+          },
+          {
+            "name": "Token-Permissions",
+            "score": 10
+          },
+          {
+            "name": "CII-Best-Practices",
+            "score": 0
+          },
+          {
+            "name": "Signed-Releases",
+            "score": -1
+          },
+          {
+            "name": "Vulnerabilities",
+            "score": 6
+          },
+          {
+            "name": "SAST",
+            "score": 7
+          },
+          {
+            "name": "License",
+            "score": 10
+          },
+          {
+            "name": "Fuzzing",
+            "score": 0
+          },
+          {
+            "name": "Dependency-Update-Tool",
+            "score": 10
+          },
+          {
+            "name": "Security-Policy",
+            "score": 9
+          },
+          {
+            "name": "Branch-Protection",
+            "score": 0
+          },
+          {
+            "name": "Pinned-Dependencies",
+            "score": 5
+          },
+          {
+            "name": "CI-Tests",
+            "score": 4
+          },
+          {
+            "name": "Contributors",
+            "score": 10
+          }
+        ]
+      },
+      "osv": {
+        "state": "OK",
+        "canonical_ids": [],
+        "matched_ids": []
+      },
+      "in_sbom": true,
+      "depsdev_errors": []
+    }
+  ],
+  "edges": [
+    {
+      "source": "pkg:npm/accepts@1.3.8",
+      "target": "pkg:npm/mime-types@2.1.35",
+      "requirement": "~2.1.34"
+    },
+    {
+      "source": "pkg:npm/accepts@1.3.8",
+      "target": "pkg:npm/negotiator@0.6.3",
+      "requirement": "0.6.3"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/bytes@3.1.2",
+      "requirement": "3.1.2"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/content-type@1.0.5",
+      "requirement": "~1.0.5"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/debug@2.6.9",
+      "requirement": "2.6.9"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/depd@2.0.0",
+      "requirement": "2.0.0"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/destroy@1.2.0",
+      "requirement": "1.2.0"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/http-errors@2.0.0",
+      "requirement": "2.0.0"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/iconv-lite@0.4.24",
+      "requirement": "0.4.24"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/on-finished@2.4.1",
+      "requirement": "2.4.1"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/qs@6.13.0",
+      "requirement": "6.13.0"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/raw-body@2.5.2",
+      "requirement": "2.5.2"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/type-is@1.6.18",
+      "requirement": "~1.6.18"
+    },
+    {
+      "source": "pkg:npm/body-parser@1.20.3",
+      "target": "pkg:npm/unpipe@1.0.0",
+      "requirement": "1.0.0"
+    },
+    {
+      "source": "pkg:npm/call-bind-apply-helpers@1.0.2",
+      "target": "pkg:npm/es-errors@1.3.0",
+      "requirement": "^1.3.0"
+    },
+    {
+      "source": "pkg:npm/call-bind-apply-helpers@1.0.2",
+      "target": "pkg:npm/function-bind@1.1.2",
+      "requirement": "^1.1.2"
+    },
+    {
+      "source": "pkg:npm/call-bound@1.0.4",
+      "target": "pkg:npm/call-bind-apply-helpers@1.0.2",
+      "requirement": "^1.0.2"
+    },
+    {
+      "source": "pkg:npm/call-bound@1.0.4",
+      "target": "pkg:npm/get-intrinsic@1.3.1",
+      "requirement": "^1.3.0"
+    },
+    {
+      "source": "pkg:npm/content-disposition@0.5.4",
+      "target": "pkg:npm/safe-buffer@5.2.1",
+      "requirement": "5.2.1"
+    },
+    {
+      "source": "pkg:npm/debug@2.6.9",
+      "target": "pkg:npm/ms@2.0.0",
+      "requirement": "2.0.0"
+    },
+    {
+      "source": "pkg:npm/dunder-proto@1.0.1",
+      "target": "pkg:npm/call-bind-apply-helpers@1.0.2",
+      "requirement": "^1.0.1"
+    },
+    {
+      "source": "pkg:npm/dunder-proto@1.0.1",
+      "target": "pkg:npm/es-errors@1.3.0",
+      "requirement": "^1.3.0"
+    },
+    {
+      "source": "pkg:npm/dunder-proto@1.0.1",
+      "target": "pkg:npm/gopd@1.2.0",
+      "requirement": "^1.2.0"
+    },
+    {
+      "source": "pkg:npm/es-object-atoms@1.1.2",
+      "target": "pkg:npm/es-errors@1.3.0",
+      "requirement": "^1.3.0"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/accepts@1.3.8",
+      "requirement": "~1.3.8"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/array-flatten@1.1.1",
+      "requirement": "1.1.1"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/body-parser@1.20.3",
+      "requirement": "1.20.3"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/content-disposition@0.5.4",
+      "requirement": "0.5.4"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/content-type@1.0.5",
+      "requirement": "~1.0.4"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/cookie-signature@1.0.6",
+      "requirement": "1.0.6"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/cookie@0.7.1",
+      "requirement": "0.7.1"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/debug@2.6.9",
+      "requirement": "2.6.9"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/depd@2.0.0",
+      "requirement": "2.0.0"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/encodeurl@2.0.1",
+      "requirement": "~2.0.0"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/escape-html@1.0.3",
+      "requirement": "~1.0.3"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/etag@1.8.1",
+      "requirement": "~1.8.1"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/finalhandler@1.3.1",
+      "requirement": "1.3.1"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/fresh@0.5.2",
+      "requirement": "0.5.2"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/http-errors@2.0.0",
+      "requirement": "2.0.0"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/merge-descriptors@1.0.3",
+      "requirement": "1.0.3"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/methods@1.1.2",
+      "requirement": "~1.1.2"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/on-finished@2.4.1",
+      "requirement": "2.4.1"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/parseurl@1.3.3",
+      "requirement": "~1.3.3"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/path-to-regexp@0.1.12",
+      "requirement": "0.1.12"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/proxy-addr@2.0.8",
+      "requirement": "~2.0.7"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/qs@6.13.0",
+      "requirement": "6.13.0"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/range-parser@1.2.1",
+      "requirement": "~1.2.1"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/safe-buffer@5.2.1",
+      "requirement": "5.2.1"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/send@0.19.0",
+      "requirement": "0.19.0"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/serve-static@1.16.2",
+      "requirement": "1.16.2"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/setprototypeof@1.2.0",
+      "requirement": "1.2.0"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/statuses@2.0.1",
+      "requirement": "2.0.1"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/type-is@1.6.18",
+      "requirement": "~1.6.18"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/utils-merge@1.0.1",
+      "requirement": "1.0.1"
+    },
+    {
+      "source": "pkg:npm/express@4.21.2",
+      "target": "pkg:npm/vary@1.1.2",
+      "requirement": "~1.1.2"
+    },
+    {
+      "source": "pkg:npm/finalhandler@1.3.1",
+      "target": "pkg:npm/debug@2.6.9",
+      "requirement": "2.6.9"
+    },
+    {
+      "source": "pkg:npm/finalhandler@1.3.1",
+      "target": "pkg:npm/encodeurl@2.0.1",
+      "requirement": "~2.0.0"
+    },
+    {
+      "source": "pkg:npm/finalhandler@1.3.1",
+      "target": "pkg:npm/escape-html@1.0.3",
+      "requirement": "~1.0.3"
+    },
+    {
+      "source": "pkg:npm/finalhandler@1.3.1",
+      "target": "pkg:npm/on-finished@2.4.1",
+      "requirement": "2.4.1"
+    },
+    {
+      "source": "pkg:npm/finalhandler@1.3.1",
+      "target": "pkg:npm/parseurl@1.3.3",
+      "requirement": "~1.3.3"
+    },
+    {
+      "source": "pkg:npm/finalhandler@1.3.1",
+      "target": "pkg:npm/statuses@2.0.1",
+      "requirement": "2.0.1"
+    },
+    {
+      "source": "pkg:npm/finalhandler@1.3.1",
+      "target": "pkg:npm/unpipe@1.0.0",
+      "requirement": "~1.0.0"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/async-function@1.0.0",
+      "requirement": "^1.0.0"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/async-generator-function@1.0.0",
+      "requirement": "^1.0.0"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/call-bind-apply-helpers@1.0.2",
+      "requirement": "^1.0.2"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/es-define-property@1.0.1",
+      "requirement": "^1.0.1"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/es-errors@1.3.0",
+      "requirement": "^1.3.0"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/es-object-atoms@1.1.2",
+      "requirement": "^1.1.1"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/function-bind@1.1.2",
+      "requirement": "^1.1.2"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/generator-function@2.0.1",
+      "requirement": "^2.0.0"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/get-proto@1.0.1",
+      "requirement": "^1.0.1"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/gopd@1.2.0",
+      "requirement": "^1.2.0"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/has-symbols@1.1.0",
+      "requirement": "^1.1.0"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/hasown@2.0.4",
+      "requirement": "^2.0.2"
+    },
+    {
+      "source": "pkg:npm/get-intrinsic@1.3.1",
+      "target": "pkg:npm/math-intrinsics@1.1.0",
+      "requirement": "^1.1.0"
+    },
+    {
+      "source": "pkg:npm/get-proto@1.0.1",
+      "target": "pkg:npm/dunder-proto@1.0.1",
+      "requirement": "^1.0.1"
+    },
+    {
+      "source": "pkg:npm/get-proto@1.0.1",
+      "target": "pkg:npm/es-object-atoms@1.1.2",
+      "requirement": "^1.0.0"
+    },
+    {
+      "source": "pkg:npm/hasown@2.0.4",
+      "target": "pkg:npm/function-bind@1.1.2",
+      "requirement": "^1.1.2"
+    },
+    {
+      "source": "pkg:npm/http-errors@2.0.0",
+      "target": "pkg:npm/depd@2.0.0",
+      "requirement": "2.0.0"
+    },
+    {
+      "source": "pkg:npm/http-errors@2.0.0",
+      "target": "pkg:npm/inherits@2.0.4",
+      "requirement": "2.0.4"
+    },
+    {
+      "source": "pkg:npm/http-errors@2.0.0",
+      "target": "pkg:npm/setprototypeof@1.2.0",
+      "requirement": "1.2.0"
+    },
+    {
+      "source": "pkg:npm/http-errors@2.0.0",
+      "target": "pkg:npm/statuses@2.0.1",
+      "requirement": "2.0.1"
+    },
+    {
+      "source": "pkg:npm/http-errors@2.0.0",
+      "target": "pkg:npm/toidentifier@1.0.1",
+      "requirement": "1.0.1"
+    },
+    {
+      "source": "pkg:npm/iconv-lite@0.4.24",
+      "target": "pkg:npm/safer-buffer@2.1.2",
+      "requirement": ">= 2.1.2 < 3"
+    },
+    {
+      "source": "pkg:npm/mime-types@2.1.35",
+      "target": "pkg:npm/mime-db@1.52.0",
+      "requirement": "1.52.0"
+    },
+    {
+      "source": "pkg:npm/on-finished@2.4.1",
+      "target": "pkg:npm/ee-first@1.1.1",
+      "requirement": "1.1.1"
+    },
+    {
+      "source": "pkg:npm/proxy-addr@2.0.8",
+      "target": "pkg:npm/forwarded@0.2.0",
+      "requirement": "0.2.0"
+    },
+    {
+      "source": "pkg:npm/proxy-addr@2.0.8",
+      "target": "pkg:npm/ipaddr.js@1.9.1",
+      "requirement": "1.9.1"
+    },
+    {
+      "source": "pkg:npm/qs@6.13.0",
+      "target": "pkg:npm/side-channel@1.1.1",
+      "requirement": "^1.0.6"
+    },
+    {
+      "source": "pkg:npm/raw-body@2.5.2",
+      "target": "pkg:npm/bytes@3.1.2",
+      "requirement": "3.1.2"
+    },
+    {
+      "source": "pkg:npm/raw-body@2.5.2",
+      "target": "pkg:npm/http-errors@2.0.0",
+      "requirement": "2.0.0"
+    },
+    {
+      "source": "pkg:npm/raw-body@2.5.2",
+      "target": "pkg:npm/iconv-lite@0.4.24",
+      "requirement": "0.4.24"
+    },
+    {
+      "source": "pkg:npm/raw-body@2.5.2",
+      "target": "pkg:npm/unpipe@1.0.0",
+      "requirement": "1.0.0"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/debug@2.6.9",
+      "requirement": "2.6.9"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/depd@2.0.0",
+      "requirement": "2.0.0"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/destroy@1.2.0",
+      "requirement": "1.2.0"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/encodeurl@1.0.2",
+      "requirement": "~1.0.2"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/escape-html@1.0.3",
+      "requirement": "~1.0.3"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/etag@1.8.1",
+      "requirement": "~1.8.1"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/fresh@0.5.2",
+      "requirement": "0.5.2"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/http-errors@2.0.0",
+      "requirement": "2.0.0"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/mime@1.6.0",
+      "requirement": "1.6.0"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/ms@2.1.3",
+      "requirement": "2.1.3"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/on-finished@2.4.1",
+      "requirement": "2.4.1"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/range-parser@1.2.1",
+      "requirement": "~1.2.1"
+    },
+    {
+      "source": "pkg:npm/send@0.19.0",
+      "target": "pkg:npm/statuses@2.0.1",
+      "requirement": "2.0.1"
+    },
+    {
+      "source": "pkg:npm/serve-static@1.16.2",
+      "target": "pkg:npm/encodeurl@2.0.1",
+      "requirement": "~2.0.0"
+    },
+    {
+      "source": "pkg:npm/serve-static@1.16.2",
+      "target": "pkg:npm/escape-html@1.0.3",
+      "requirement": "~1.0.3"
+    },
+    {
+      "source": "pkg:npm/serve-static@1.16.2",
+      "target": "pkg:npm/parseurl@1.3.3",
+      "requirement": "~1.3.3"
+    },
+    {
+      "source": "pkg:npm/serve-static@1.16.2",
+      "target": "pkg:npm/send@0.19.0",
+      "requirement": "0.19.0"
+    },
+    {
+      "source": "pkg:npm/side-channel-list@1.0.1",
+      "target": "pkg:npm/es-errors@1.3.0",
+      "requirement": "^1.3.0"
+    },
+    {
+      "source": "pkg:npm/side-channel-list@1.0.1",
+      "target": "pkg:npm/object-inspect@1.13.4",
+      "requirement": "^1.13.4"
+    },
+    {
+      "source": "pkg:npm/side-channel-map@1.0.1",
+      "target": "pkg:npm/call-bound@1.0.4",
+      "requirement": "^1.0.2"
+    },
+    {
+      "source": "pkg:npm/side-channel-map@1.0.1",
+      "target": "pkg:npm/es-errors@1.3.0",
+      "requirement": "^1.3.0"
+    },
+    {
+      "source": "pkg:npm/side-channel-map@1.0.1",
+      "target": "pkg:npm/get-intrinsic@1.3.1",
+      "requirement": "^1.2.5"
+    },
+    {
+      "source": "pkg:npm/side-channel-map@1.0.1",
+      "target": "pkg:npm/object-inspect@1.13.4",
+      "requirement": "^1.13.3"
+    },
+    {
+      "source": "pkg:npm/side-channel-weakmap@1.0.2",
+      "target": "pkg:npm/call-bound@1.0.4",
+      "requirement": "^1.0.2"
+    },
+    {
+      "source": "pkg:npm/side-channel-weakmap@1.0.2",
+      "target": "pkg:npm/es-errors@1.3.0",
+      "requirement": "^1.3.0"
+    },
+    {
+      "source": "pkg:npm/side-channel-weakmap@1.0.2",
+      "target": "pkg:npm/get-intrinsic@1.3.1",
+      "requirement": "^1.2.5"
+    },
+    {
+      "source": "pkg:npm/side-channel-weakmap@1.0.2",
+      "target": "pkg:npm/object-inspect@1.13.4",
+      "requirement": "^1.13.3"
+    },
+    {
+      "source": "pkg:npm/side-channel-weakmap@1.0.2",
+      "target": "pkg:npm/side-channel-map@1.0.1",
+      "requirement": "^1.0.1"
+    },
+    {
+      "source": "pkg:npm/side-channel@1.1.1",
+      "target": "pkg:npm/es-errors@1.3.0",
+      "requirement": "^1.3.0"
+    },
+    {
+      "source": "pkg:npm/side-channel@1.1.1",
+      "target": "pkg:npm/object-inspect@1.13.4",
+      "requirement": "^1.13.4"
+    },
+    {
+      "source": "pkg:npm/side-channel@1.1.1",
+      "target": "pkg:npm/side-channel-list@1.0.1",
+      "requirement": "^1.0.1"
+    },
+    {
+      "source": "pkg:npm/side-channel@1.1.1",
+      "target": "pkg:npm/side-channel-map@1.0.1",
+      "requirement": "^1.0.1"
+    },
+    {
+      "source": "pkg:npm/side-channel@1.1.1",
+      "target": "pkg:npm/side-channel-weakmap@1.0.2",
+      "requirement": "^1.0.2"
+    },
+    {
+      "source": "pkg:npm/type-is@1.6.18",
+      "target": "pkg:npm/media-typer@0.3.0",
+      "requirement": "0.3.0"
+    },
+    {
+      "source": "pkg:npm/type-is@1.6.18",
+      "target": "pkg:npm/mime-types@2.1.35",
+      "requirement": "~2.1.24"
+    }
+  ],
+  "failures": [],
+  "sbom_coverage": {
+    "syft_packages": 69,
+    "depsdev_packages": 72,
+    "in_both": 65,
+    "missing_from_sbom": [
+      "async-function@1.0.0",
+      "async-generator-function@1.0.0",
+      "encodeurl@1.0.2",
+      "encodeurl@2.0.1",
+      "generator-function@2.0.1",
+      "get-intrinsic@1.3.1",
+      "object-inspect@1.13.4"
+    ],
+    "extra_in_sbom": [
+      "encodeurl@1.0.4",
+      "encodeurl@2.0.3",
+      "get-intrinsic@1.3.0",
+      "object-inspect@1.14.0"
+    ]
+  }
+}

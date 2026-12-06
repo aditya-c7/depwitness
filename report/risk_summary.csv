@@ -1,0 +1,2 @@
+ecosystem,root_purl,root_scorecard_state,root_score,direct_packages,transitive_packages,direct_low_lt5,transitive_low_lt5,direct_low_lt6,transitive_low_lt6,direct_osv_flagged,transitive_osv_flagged
+npm,pkg:npm/express@4.21.2,SCORED,8.9,31,40,9,13,11,20,3,0

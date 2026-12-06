@@ -1,0 +1,2 @@
+ecosystem,packages,mapped_repos,scored,score_zero,unmapped_repo,no_scorecard_data,api_error,osv_flagged_packages,osv_canonical_advisories,in_sbom_count,missing_from_sbom_count
+npm,72,72,56,0,0,16,0,3,8,65,7
