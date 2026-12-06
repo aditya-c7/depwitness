@@ -1,7 +1,7 @@
 # depwitness
 
 [![verify-replay](https://github.com/aditya-c7/depwitness/actions/workflows/verify-replay.yml/badge.svg)](https://github.com/aditya-c7/depwitness/actions/workflows/verify-replay.yml)
-[![OpenSSF Scorecard](https://api.securityscorecards.dev/aditya-c7/depwitness/badge.svg)](https://api.securityscorecards.dev/aditya-c7/depwitness)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aditya-c7/depwitness/badge)](https://api.scorecard.dev/projects/github.com/aditya-c7/depwitness)
 
 depwitness collects Syft, deps.dev, OpenSSF Scorecard, and OSV data for one pinned npm release and freezes the result as a hashed snapshot. An offline analyzer then writes coverage, risk, and traced-path reports from that snapshot alone, with no network calls.
 
